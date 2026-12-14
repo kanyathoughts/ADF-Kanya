@@ -1,0 +1,16 @@
+{
+	"name": "adf-kanya-new",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "b104de3c-8f5f-42d2-a855-2f9652727a53",
+		"tenantId": "78e4dbd3-4680-4d63-ac44-072af815bac5"
+	}
+}
